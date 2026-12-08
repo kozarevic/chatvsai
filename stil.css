@@ -1,0 +1,31 @@
+:root {
+  color-scheme: dark;
+  --pozadina: #0d0f12;
+  --tekst: #e8eaed;
+  --prigusen: #9aa0a6;
+  --crvena: #e5393b;
+  --zlato: #f2c14e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--pozadina);
+  color: var(--tekst);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+.oznaka { margin: 0; color: var(--crvena); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; }
+.oznaka a { color: inherit; text-decoration: none; }
+h1 { margin: .2rem 0 1rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+h2 { margin-top: 2.2rem; font-size: 1.2rem; }
+.uvod { font-size: 1.15rem; }
+.datum { color: var(--prigusen); margin-top: -.5rem; }
+a { color: var(--zlato); }
+code { background: #1c2026; padding: .1em .4em; border-radius: 4px; font-size: .95em; }
+ul { padding-left: 1.2rem; }
+.vrijeme { list-style: none; padding: 0; }
+.dugme {
+  display: inline-block; margin-top: 1rem; padding: .7rem 1.2rem; border-radius: 8px;
+  background: var(--crvena); color: #fff; font-weight: 700; text-decoration: none;
+}
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #262b33; color: var(--prigusen); font-size: .9rem; }
