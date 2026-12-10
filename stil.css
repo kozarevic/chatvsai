@@ -29,3 +29,6 @@ ul { padding-left: 1.2rem; }
   background: var(--crvena); color: #fff; font-weight: 700; text-decoration: none;
 }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #262b33; color: var(--prigusen); font-size: .9rem; }
+
+.sljedeci { font-weight: 700; font-size: 1.15rem; }
+.napomena { opacity: .7; font-size: .9rem; }
